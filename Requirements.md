@@ -1,5 +1,10 @@
-## Obdrzeni pozadavku od klienta
+## Vyhodnocení pozadavku od klienta
 * Hruby navrh projektu
+- klient vyloží svou představu o fukncích systému
+- vstupy, výstupy
+- funkcionalita systému
+- 
+
 * Popis funkcnosti
 * web / app
 
