@@ -1,1 +1,4 @@
-ads
+* Dostaneme pozadavky od klienta
+* Konzultace pozadavku s klientem
+* Stanovení finalní podoby probraných pozadavků
+* 
