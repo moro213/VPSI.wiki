@@ -17,3 +17,5 @@
 ## Stanovení finalního návhu probraných pozadavků
 * Na zaklade konzultaci vytvorit finalni podobu
 * Stanoveni systemovych pozadavku
+
+hint: typ produktu = webova stránka... template z netu -> use cases ....................
