@@ -1,6 +1,10 @@
-This is wiki for VPSI project !
+# This is wiki for VPSI project !
 
-Consists of:
+# Consists of:
+
+* Project Managment
+___________________
+## Project life cycle:
 
 * Requirements
 
