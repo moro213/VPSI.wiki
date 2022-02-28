@@ -1,8 +1,8 @@
 ## Vyhodnocení pozadavku od klienta
 * Komunikace s klientem
 - Zpracování požadavků
- - vstupy, výstupy
- - funkcionalita systému
+ > - vstupy, výstupy
+ > - funkcionalita systému
 
 ## Konzultace pozadavku s klientem
 * Co je mozne co neni
