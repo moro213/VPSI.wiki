@@ -3,13 +3,13 @@
 * Komunikace s klientem
 * Zpracování požadavků
 
-[detail](https://github.com/moro213/VPSI/wiki/Vyhodnocen%C3%AD-pozadavku-od-klienta)
+[detail](https://github.com/moro213/VPSI/wiki/2.1-Vyhodnocení-pozadavku-od-klienta)
 
 ## Konzultace pozadavku s klientem
 
 * Stanovení nabídky
 
-[detail](https://github.com/moro213/VPSI/wiki/Konzultace-pozadavku-s-klientem)
+[detail](https://github.com/moro213/VPSI/wiki/2.2-Konzultace-pozadavku-s-klientem)
  
 ## Stanovení finalního návhu probraných pozadavků
 * Na zaklade konzultaci vytvorit finalni podobu
