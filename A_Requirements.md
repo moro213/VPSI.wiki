@@ -1,8 +1,9 @@
 ## Vyhodnocení pozadavku od klienta
+
 * Komunikace s klientem
-- Zpracování požadavků
- > - vstupy, výstupy
- > - funkcionalita systému
+* Zpracování požadavků
+
+[detail](https://github.com/moro213/VPSI/wiki/Vyhodnocen%C3%AD-pozadavku-od-klienta)
 
 ## Konzultace pozadavku s klientem
 * Co je mozne co neni
