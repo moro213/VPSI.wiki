@@ -17,7 +17,6 @@
 
 [detail](https://github.com/moro213/VPSI/wiki/2.3-Stanoven%C3%AD-finaln%C3%ADho-n%C3%A1vhu-probran%C3%BDch-pozadavk%C5%AF)
 
-hint: typ produktu = webova stránka... template z netu -> use cases ....................
 
 ## RASCI Tabulka pro Requirments
 ![image](https://user-images.githubusercontent.com/11085411/160424073-00d90d6c-ea82-44dc-a82b-b58c29df10db.png)
