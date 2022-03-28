@@ -8,8 +8,6 @@ ___________________
 
 * Requirements
 
-* Analysis
-
 * Implementation
 
 * Testing
