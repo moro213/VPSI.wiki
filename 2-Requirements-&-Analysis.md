@@ -20,3 +20,9 @@
 
 ## RASCI Tabulka pro Requirments
 ![image](https://user-images.githubusercontent.com/11085411/160424073-00d90d6c-ea82-44dc-a82b-b58c29df10db.png)
+
+## Role
+* Management -> Project manager + team
+* Prodej -> Sales manager, Analytik prodeju + team
+* Analyza pozadavku -> Analytik pozadavku, Analytik dat
+* Vyvoj -> Head developer front end + team, Head developer back end + team, UI Specialist, UX Specialist
