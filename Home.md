@@ -2,7 +2,7 @@
 
 # Consists of:
 
-* Project Managment
+* [Project Management](https://github.com/moro213/VPSI/wiki/1.-Project-Managment)
 ___________________
 ## Project life cycle:
 
