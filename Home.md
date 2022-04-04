@@ -6,9 +6,9 @@
 ___________________
 ## Project life cycle:
 
-* Requirements
+* [Requirements & Analysis](https://github.com/moro213/VPSI/wiki/2-Requirements-&-Analysis)
 
-* Implementation
+* [Implementation ](https://github.com/moro213/VPSI/wiki/3.-Implementation)
 
-* Testing
+* [Testing] (https://github.com/moro213/VPSI/wiki/4.-Testing)
 
