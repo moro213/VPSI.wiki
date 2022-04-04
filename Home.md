@@ -10,5 +10,4 @@ ___________________
 
 * [Implementation ](https://github.com/moro213/VPSI/wiki/3.-Implementation)
 
-* [Testing] (https://github.com/moro213/VPSI/wiki/4.-Testing)
-
+* [Testing](https://github.com/moro213/VPSI/wiki/4.-Testing)
