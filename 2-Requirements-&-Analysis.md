@@ -20,6 +20,8 @@
 
 ## RASCI Tabulka pro Requirments
 ![image](https://user-images.githubusercontent.com/11085411/160424073-00d90d6c-ea82-44dc-a82b-b58c29df10db.png)
+![image](https://user-images.githubusercontent.com/11085411/161563210-17d8978f-ba3e-4496-ad15-cf598338a2c2.png)
+
 
 ## Role
 * Management -> Project manager + team
